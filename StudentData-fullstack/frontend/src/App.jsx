@@ -90,7 +90,7 @@ function App() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-100">
+    <div className="min-h-screen bg-gray-100 outfit">
 
       {/* Navbar */}
       <nav className="bg-white border-b border-gray-200 px-8 py-4">
