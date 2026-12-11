@@ -1,4 +1,6 @@
 
+//! counter App using useReducer hook
+
 import { useReducer } from "react";
 
 const initialState = 0;
