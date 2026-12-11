@@ -1,11 +1,12 @@
 import { useState } from "react";
 import ProductList from "./ProductList";
 
-function App() {
+function ProductApp() {
   const [name, setName] = useState("");
   const [price, setPrice] = useState("");
   const [category, setCategory] = useState("");
   const [image, setImage] = useState("");
+
   const [products, setProducts] = useState([]);
 
   const handleImage = (e) => {
@@ -14,7 +15,7 @@ function App() {
       setImage(URL.createObjectURL(file));
     }
   };
-
+// Add product function................
   const addProduct = (e) => {
     e.preventDefault();
 
@@ -33,6 +34,7 @@ function App() {
     setImage("");
     e.target.reset();
   };
+// delete product function.....
 
   const deleteProduct = (id) => {
     setProducts(products.filter((product) => product.id !== id));
@@ -78,9 +80,11 @@ function App() {
         <button className="primary-button" type="submit">Add Product</button>
       </form>
 
+ 
+
       <ProductList products={products} deleteProduct={deleteProduct} />
     </main>
   );
 }
 
-export default App;
+export default ProductApp;

@@ -8,8 +8,8 @@ function ProductList({ products, deleteProduct }) {
       ) : (
         <div className="product-grid">
           {products.map((product) => (
-            <article className="product-card" key={product.id}>
-              <img className="product-image" src={product.image} alt={product.name} />
+            <div className="product-card" key={product.id}>
+              <img className="product-image" src={product.image} alt="no image" />
               <h3 className="product-name">{product.name}</h3>
               <p className="category">{product.category}</p>
               <p className="price">₹{product.price}</p>
@@ -19,7 +19,7 @@ function ProductList({ products, deleteProduct }) {
               >
                 Delete
               </button>
-            </article>
+            </div>
           ))}
         </div>
       )}
