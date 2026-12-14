@@ -15,6 +15,18 @@ const store = configureStore({
 
 export default store;
 
+// {
+//     myCounter: {
+//         count: 0,
+//         maxLimit: 0
+//     }
+// }
+//...............................................
+// {
+//     myTodo: {
+//         todos: []
+//     }
+// }
 
 
 
