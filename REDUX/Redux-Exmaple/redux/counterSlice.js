@@ -46,7 +46,7 @@ import { createSlice } from '@reduxjs/toolkit'
 
 
 
-
+// npm install @reduxjs/toolkit react-redux
 
 
 
